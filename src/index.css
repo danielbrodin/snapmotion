@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: Inter, 'SF Pro Text', 'Segoe UI', sans-serif;
+    color: #e5e7eb;
+    background-color: #09090b;
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-zinc-950 text-zinc-100;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  .hide-marker::-webkit-details-marker {
+    display: none;
+  }
+}
