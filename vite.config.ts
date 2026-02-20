@@ -4,6 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/snapmotion/',
   plugins: [
     react(),
     VitePWA({
@@ -16,10 +17,10 @@ export default defineConfig({
         theme_color: '#f97316',
         background_color: '#fff7ed',
         display: 'standalone',
-        start_url: '/',
+        start_url: '/snapmotion/',
         icons: [
           {
-            src: '/vite.svg',
+            src: '/snapmotion/vite.svg',
             sizes: 'any',
             type: 'image/svg+xml',
             purpose: 'any',
@@ -27,7 +28,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        navigateFallback: '/index.html',
+        navigateFallback: '/snapmotion/index.html',
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest}'],
       },
     }),
